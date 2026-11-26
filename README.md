@@ -20,4 +20,9 @@ I designed this for the Week 3 Half-Life programme. A YSWS hosted a hackclub to 
 
 <img width="1017" height="926" alt="image" src="https://github.com/user-attachments/assets/f1eb4bd7-cde4-4185-b04d-b30566e7a318" />
 
+## Schematic Layout
+
+<img width="642" height="583" alt="image" src="https://github.com/user-attachments/assets/7ad2c796-392b-45cc-893e-aea035b13f3b" />
+
+
 

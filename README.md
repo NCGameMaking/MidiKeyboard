@@ -5,6 +5,7 @@
 This MidiKeyboard is a 6+ part keypad that will turn voltage into sound. 
 
 ## Features:
+Contains a...
 - 1 Rotary Encoder
 - 2 Bourns slides potentiometers
 - 3 Kailh Choc Low-profile keys
@@ -26,8 +27,27 @@ This MidiKeyboard is a 6+ part keypad that will turn voltage into sound.
 
 ## Firmware:
 
+## Firmware
+Built with **CircuitPython** and **KMK** (`code.py`), this firmware turns the board into a custom USB MIDI controller with media controls and RGB lighting:
+
+* **7 Capacitive Touch Pads:** Handled by using `touchio` that auto-calibrates on boot to play a C major scale (MIDI notes 60–71, C4–B4).
+* **3 Push Switches:** Mapped to a kick drum (MIDI note 36), snare (MIDI note 38), and a custom **Sustain** pedal toggle (MIDI CC 64).
+* **Rotary Encoder:** Controls system volume (`VOLD` / `VOLU`)
+* **2 Sliders / Potentiometers:** Mapped to MIDI modulation wheel (**CC 1**) and channel volume (**CC 7**).
+* **RGB LEDs:** Drives 3 NeoPixel-style LEDs in a continuous **Rainbow** animation.
+
 ## BOM:
 
+| Item | Qty | Supplier | Cost/item | Total Cost | Link |
+| :--- | :---: | :--- | :---: | :---: | :--- |
+| Neopixels | 1 | AliExpress | $3.38 | $3.38 | [Link](https://www.aliexpress.us/item/3256807677321116.html) |
+| Bourns Potentiometers | 1 | AliExpress | $0.90 | $0.90 | [Link](https://www.aliexpress.com/item/1005006872406375.html) |
+| Kailh Choc Low-Profile Switches | 1 | AliExpress | $4.27 | $4.27 | [Link](https://www.aliexpress.com/item/1005006099736129.html) |
+| Waveshare ESP32-S3-Zero | 1 | AliExpress | $7.01 | $7.01 | [Link](https://www.aliexpress.com/item/1005007004089798.html) |
+| Rotary Encoder | 1 | AliExpress | $1.06 | $1.06 | [Link](https://www.aliexpress.com/item/1005007644083514.html) |
+| PCB | 1 | JLCPCB | $4.00 | $4.00 | [Link](https://cart.jlcpcb.com/quote) |
+| **Estimated total shipping** | 1 | | | **$11.18** | |
+| **Grand Total** | | | | **$31.80** | |
 
 
 
